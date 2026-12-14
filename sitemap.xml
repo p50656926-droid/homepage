@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.example.com/</loc>
+    <loc>https://parkjihyun-bosang.vercel.app/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <image:image><image:loc>https://www.example.com/images/photo3-hero-wide.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.example.com/images/photo1-about-wide.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.example.com/images/photo2-banner.jpg</image:loc></image:image>
+    <image:image><image:loc>https://parkjihyun-bosang.vercel.app/images/photo3-hero-wide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://parkjihyun-bosang.vercel.app/images/photo1-about-wide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://parkjihyun-bosang.vercel.app/images/photo2-banner.jpg</image:loc></image:image>
   </url>
 </urlset>
